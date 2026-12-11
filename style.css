@@ -471,7 +471,7 @@ button.btn:hover {
     display: flex;
     width: max-content;
     gap: 20px;
-    animation: gambarBerjalan 12s linear infinite;
+    animation: gambarBerjalan 40s linear infinite;
 }
 
 .slider img {
@@ -488,7 +488,7 @@ button.btn:hover {
         transform: translateX(0);
     }
     to {
-        transform: translateX(-480px);
+      transform: translateX(-2400px);
     }
 }
 
