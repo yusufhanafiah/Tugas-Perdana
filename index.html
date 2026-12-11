@@ -29,9 +29,9 @@
                 pengembangan website, dan pembuatan
                 konten digital.
             </p>
-            <a href="#biodata" class="btn">
-                Tentang Saya
-            </a>
+<button type="button" class="btn" onclick="bukaPopup()">
+    Tentang Saya
+</button>
         </div>
 
         <div class="hero-image">
@@ -81,7 +81,23 @@
     <!-- SECTION 4: PORTOFOLIO -->
     <section class="section portofolio" id="portofolio">
         <h2>Portofolio Saya</h2>
+<!-- ANIMASI GAMBAR BERJALAN -->
+<div class="slider-container">
 
+    <div class="slider" id="slider">
+
+        <img src="profil.jpeg" alt="Foto Profil 1">
+        <img src="profil.jpeg" alt="Foto Profil 2">
+        <img src="profil.jpeg" alt="Foto Profil 3">
+        <img src="profil.jpeg" alt="Foto Profil 4">
+
+    </div>
+
+</div>
+
+<button class="btn" onclick="toggleSlider()">
+    Jeda / Jalankan Animasi
+</button>
         <div class="grid portofolio-grid">
 
             <div class="project">
@@ -107,6 +123,29 @@
         <p>&copy; 2026 T. Yusuf Hanafiah.
             All Rights Reserved.</p>
     </footer>
+<!-- POP-UP TENTANG SAYA -->
+<dialog id="popup" class="popup">
 
+    <img src="profil.jpeg" 
+         class="foto-popup" 
+         alt="Foto Yusuf">
+
+    <h2>Tentang Saya</h2>
+
+    <h3>T. Yusuf Hanafiah</h3>
+
+    <p>Web Developer & Content Creator</p>
+    <p>Pendidikan: Pasca Sarjana UMSU</p>
+    <p>Hobi: Adventure & Holiday</p>
+    <p>Alamat: Jakarta Pusat</p>
+
+    <button onclick="tutupPopup()">
+        Tutup
+    </button>
+
+</dialog>
+
+<!-- HUBUNGKAN JAVASCRIPT -->
+<script src="script.js"></script>
 </body>
 </html>
