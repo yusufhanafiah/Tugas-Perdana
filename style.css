@@ -500,4 +500,101 @@ button.btn:hover {
     .popup[open] {
         animation: none;
     }
+}/* DESAIN FOTO PROFIL BARU */
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    object-position: 65% 60%;
+    border-radius: 50%;
+    padding: 8px;
+    border: 5px solid white;
+    background: linear-gradient(135deg, #00c6ff, #0047ff);
+    box-shadow: 0 15px 40px rgba(0, 100, 255, 0.3);
+    box-sizing: border-box;
+    transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .hero-image img {
+        width: 250px;
+        height: 250px;
+    }
+}
+/* DESAIN TOMBOL MEDIA SOSIAL */
+
+.social-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.social {
+    padding: 12px 20px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+/* INSTAGRAM */
+
+.instagram {
+    background: linear-gradient(
+        45deg, #f58529, #dd2a7b, #8134af
+    );
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+    background: #25D366;
+}
+
+/* TIKTOK */
+
+.tiktok {
+    background: #111111;
+}
+
+/* ANIMASI TOMBOL */
+
+.social:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* DESAIN NOMOR TELEPON */
+
+.phone-contact {
+    margin: 15px 0 20px;
+}
+
+.phone-contact a {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 2px solid #007bff;
+    border-radius: 30px;
+    color: #007bff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.phone-contact a:hover {
+    background: #007bff;
+    color: white;
 }
