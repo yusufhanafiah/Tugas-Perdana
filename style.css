@@ -598,3 +598,23 @@ button.btn:hover {
     background: #007bff;
     color: white;
 }
+/* Tampilan media sosial di HP */
+@media (max-width: 600px) {
+    .social-buttons {
+        display: flex;
+        justify-content: center;
+        flex-wrap: nowrap;
+        gap: 6px;
+    }
+
+    .social-buttons .social {
+        font-size: 12px;
+        padding: 10px 8px;
+        white-space: nowrap;
+        margin: 0;
+    }
+
+    .social-buttons .social i {
+        font-size: 14px;
+    }
+}
