@@ -1,0 +1,479 @@
+/* ==================================
+   EVO MARKET - SESI 5
+   Developed by Yusuf Hanafiah
+================================== */
+
+:root {
+    --primary: #198754;
+    --dark-green: #14532d;
+    --gold: #eab308;
+    --light-green: #e8f5e9;
+    --white: #ffffff;
+}
+
+/* Pengaturan dasar */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8faf8;
+    color: #26352c;
+    margin: 0;
+}
+
+/* Navbar */
+
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+.navbar .btn {
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* Hero Section */
+
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        #e8f5e9,
+        #ffffff,
+        #fff8dc
+    );
+    padding: 75px 15px !important;
+    border-bottom: 1px solid #dce9dc;
+}
+
+.hero-section h1 {
+    color: var(--dark-green);
+    animation: fadeUp 0.7s ease both;
+}
+
+.hero-section .lead {
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.hero-section .text-uppercase {
+    color: #647c63;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero-section .btn {
+    border-radius: 30px;
+    padding: 12px 28px;
+    margin-top: 12px;
+}
+
+/* Katalog Produk */
+
+#katalog {
+    scroll-margin-top: 90px;
+}
+
+#katalog h2 {
+    color: var(--dark-green);
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 12px;
+    border: 1px solid #d4dfd5;
+    background-color: white;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.12);
+}
+
+/* Kartu Produk */
+
+.product-card,
+#productList .card {
+    height: 100%;
+    border: 1px solid #e3e9e3;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+    animation: fadeUp 0.35s ease both;
+}
+
+@media (hover: hover) {
+    #productList .card:hover,
+    .product-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+    }
+}
+
+/* Foto Produk */
+
+.product-image,
+#productList .card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #faf8f2;
+    padding: 8px;
+    display: block;
+}
+
+/* Isi Kartu */
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+}
+
+.card-title {
+    font-size: 17px;
+    font-weight: bold;
+    color: var(--dark-green);
+    line-height: 1.4;
+}
+
+.card-text {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #68736a;
+}
+
+.product-category {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.product-price,
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+/* Tombol WhatsApp */
+
+.btn-whatsapp {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    width: 100%;
+    margin-top: auto;
+}
+
+.btn-whatsapp:hover {
+    background-color: var(--dark-green);
+    color: white;
+}
+
+.btn {
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Pagination */
+
+.pagination {
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.page-link {
+    color: var(--primary);
+    border-radius: 8px !important;
+    padding: 10px 15px;
+}
+
+.page-link:hover {
+    background-color: var(--light-green);
+    color: var(--dark-green);
+}
+
+.page-item.active .page-link {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: white;
+}
+
+/* Produk Tidak Ditemukan */
+
+.empty-state {
+    text-align: center;
+    padding: 50px 15px;
+    color: #777;
+}
+
+/* Footer */
+
+footer {
+    background: var(--dark-green) !important;
+}
+
+footer h5 {
+    color: #ffdf65;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+footer hr {
+    max-width: 80%;
+    margin: 20px auto;
+    opacity: 0.2;
+}
+
+/* Animasi Ringan */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Tablet */
+
+@media (max-width: 991px) {
+    .product-image,
+    #productList .card-img-top {
+        height: 200px;
+    }
+}
+
+/* Responsive Mobile */
+
+@media (max-width: 575px) {
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .navbar .btn {
+        font-size: 11px;
+        padding: 7px 10px;
+    }
+
+    .hero-section {
+        padding: 45px 12px !important;
+    }
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-section .lead {
+        font-size: 20px;
+    }
+
+    .product-image,
+    #productList .card-img-top {
+        height: 155px;
+        padding: 5px;
+    }
+
+    .card-body {
+        padding: 10px;
+    }
+
+    .card-title {
+        font-size: 14px;
+    }
+
+    .card-text {
+        font-size: 11px;
+    }
+
+    .product-price,
+    .price {
+        font-size: 16px;
+    }
+
+    .btn-whatsapp {
+        font-size: 11px;
+        padding: 9px 5px;
+    }
+
+    .page-link {
+        padding: 8px 12px;
+    }
+}
+
+/* Aksesibilitas Animasi */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}/* Menu Navigasi Evo Market */
+.menu-navigasi {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.menu-navigasi a {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 10px 5px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.menu-navigasi a:hover {
+    color: #ffc107;
+    transform: translateY(-3px);
+}
+
+.menu-navigasi .menu-promo {
+    color: #ffc107;
+    font-weight: 700;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+#beranda,
+#katalog,
+#promo,
+#tentang {
+    scroll-margin-top: 190px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+/* Finishing Tampilan Mobile */
+@media (max-width: 576px) {
+
+    .navbar .container {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .navbar-brand {
+        margin: 0;
+        padding: 0;
+    }
+
+    .navbar-brand img {
+        width: 85px !important;
+        height: 85px !important;
+    }
+
+    .menu-navigasi {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .menu-navigasi a {
+        font-size: 13px;
+        padding: 5px 3px;
+    }
+
+    .navbar .btn {
+        font-size: 12px;
+        margin-bottom: 8px;
+    }
+
+}
+/* Finishing Tampilan Tablet */
+@media (min-width: 577px) and (max-width: 991px) {
+
+    .navbar-brand img {
+        width: 90px !important;
+        height: 90px !important;
+    }
+
+    .navbar .container {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .menu-navigasi {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu-navigasi a {
+        font-size: 14px;
+    }
+
+    .navbar .btn {
+        font-size: 12px;
+    }
+}
+/* Finishing Accessibility - Contrast */
+
+.navbar.bg-success,
+#promo .bg-success,
+footer.bg-success {
+    background-color: #286b35 !important;
+}
+
+.menu-navigasi .menu-promo {
+    color: #ffc107 !important;
+}
+
+.navbar .btn-outline-light {
+    color: #ffffff !important;
+    border-color: #ffffff;
+}
+
+#promo .text-warning {
+    color: #ffc107 !important;
+}
