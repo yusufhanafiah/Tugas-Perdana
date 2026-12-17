@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Evo Market | Online Store</title>
+<meta name="description" content="Evo Market menyediakan kue Marend, ice cream, smoothies, aneka jus, makanan dan camilan dengan harga terjangkau. Jajan Enak, Setiap Hari!">
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-success sticky-top shadow-sm">
+        <div class="container">
+ <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+    <img src="../assets/bisnis/evo-market.jpeg"
+         alt="Logo Evo Market"
+        style="width:160px; height:160px; object-fit:contain; border-radius:12px; background:white;";">
+    
+</a>
+<!-- Menu Navigasi -->
+<div class="menu-navigasi">
+    <a href="#beranda">Beranda</a>
+    <a href="#katalog">Produk</a>
+    <a href="#promo" class="menu-promo">Promo</a>
+    <a href="#tentang">Tentang Kami</a>
+</div>
+            <a href="https://wa.me/6281268649992"
+               class="btn btn-outline-light"
+               target="_blank" rel="noopener">
+                <i class="bi bi-whatsapp"></i>
+                Hubungi Kami
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="beranda" class="hero-section text-center py-5">
+        <div class="container">
+            <p class="text-uppercase">
+                Fresh • Simple • Everyday
+            </p>
+
+            <h1 class="display-5 fw-bold">
+                Selamat Datang di Evo Market
+            </h1>
+
+            <p class="lead">
+                Jajan Enak, Setiap Hari!
+            </p>
+
+            <p>
+                Kue Marend, Ice Cream, Smoothies,
+                Aneka Jus dan Camilan Favorit.
+            </p>
+
+            <a href="#katalog" class="btn btn-success">
+                <i class="bi bi-bag"></i>
+                Lihat Produk
+            </a>
+        </div>
+    </header>
+
+    <!-- Katalog Produk -->
+    <main class="container py-5" id="katalog">
+
+        <h2 class="fw-bold text-center mb-4">
+            Katalog Produk
+        </h2>
+
+        <!-- Pencarian, Filter dan Sorting -->
+        <div class="row g-3 mb-4">
+
+            <div class="col-12 col-md-4">
+                <label for="searchInput" class="form-label">
+                    Cari Produk
+                </label>
+                <input type="search"
+                       id="searchInput"
+                       class="form-control"
+                       placeholder="Cari nama produk...">
+            </div>
+
+            <div class="col-12 col-md-4">
+                <label for="categoryFilter" class="form-label">
+                    Kategori
+                </label>
+                <select id="categoryFilter" class="form-select">
+                    <option value="all">Semua Kategori</option>
+                    <option value="Kue Kering Marend">Kue Kering Marend</option>
+                    <option value="Ice Cream Cone">Ice Cream Cone</option>
+                    <option value="Smoothies">Smoothies</option>
+                    <option value="Aneka Jus Buah">Aneka Jus Buah</option>
+                    <option value="Kopi & Teh">Kopi & Teh</option>
+                    <option value="Makanan Siap Saji">Makanan Siap Saji</option>
+                    <option value="Makanan Ringan">Makanan Ringan</option>
+                </select>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <label for="sortPrice" class="form-label">
+                    Urutkan Harga
+                </label>
+                <select id="sortPrice" class="form-select">
+                    <option value="default">Urutan Default</option>
+                    <option value="asc">Termurah ke Termahal</option>
+                    <option value="desc">Termahal ke Termurah</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- Jumlah Produk -->
+        <p id="productCount" class="text-muted" aria-live="polite"></p>
+
+        <!-- Daftar Produk -->
+        <div id="productList"
+             class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3">
+        </div>
+
+        <!-- Pagination -->
+        <nav class="mt-5" aria-label="Halaman produk">
+            <ul id="pagination"
+                class="pagination justify-content-center">
+            </ul>
+        </nav>
+
+    </main>
+<!-- PROMO EVO MARKET -->
+<section id="promo" class="py-5 bg-light">
+    <div class="container text-center">
+        <h2 class="fw-bold text-success mb-4">
+            Promo Evo Market
+        </h2>
+
+        <div class="bg-success text-white rounded-4 p-5 shadow-sm">
+            <h2 class="fw-bold text-warning">
+                Jajan Enak, Harga Hemat!
+            </h2>
+
+            <p class="lead">
+                Nikmati Ice Cream mulai Rp5.000
+            </p>
+
+            <p>
+                Temukan makanan dan minuman favoritmu
+                setiap hari di Evo Market.
+            </p>
+
+            <a href="#katalog" class="btn btn-warning fw-bold">
+                Lihat Menu
+            </a>
+        </div>
+    </div>
+</section>
+<!-- TENTANG KAMI -->
+<section id="tentang" class="py-5 bg-white">
+    <div class="container text-center">
+
+        <h2 class="fw-bold text-success mb-4">
+            Tentang Evo Market
+        </h2>
+
+        <h5 class="text-success">
+            Fresh • Simple • Everyday
+        </h5>
+
+        <p class="lead">
+            Jajan Enak, Setiap Hari!
+        </p>
+
+        <p>
+            Evo Market merupakan usaha yang berpusat
+            di <strong>Sumatera Utara</strong>,
+            namun kini telah berkembang hingga ke
+            Riau, Jakarta, Bandung, dan Surabaya.
+        </p>
+
+        <p>
+            Kami menyediakan berbagai pilihan makanan
+            dan minuman dengan harga terjangkau,
+            serta mengutamakan kemudahan dalam
+            berbelanja dan pemesanan.
+        </p>
+
+        <h5 class="fw-bold text-success mt-4">
+            Jangkauan Evo Market
+        </h5>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 my-4">
+            <span class="badge bg-success p-3">
+                <i class="bi bi-geo-alt-fill"></i>
+                Sumatera Utara (Pusat)
+            </span>
+            <span class="badge bg-success p-3">Riau</span>
+            <span class="badge bg-success p-3">Jakarta</span>
+            <span class="badge bg-success p-3">Bandung</span>
+            <span class="badge bg-success p-3">Surabaya</span>
+        </div>
+
+        <div class="row g-4 mt-3">
+
+            <div class="col-md-4">
+                <i class="bi bi-basket fs-1 text-success"></i>
+                <h5 class="mt-3">Pilihan Beragam</h5>
+                <p>30 pilihan makanan dan minuman.</p>
+            </div>
+
+            <div class="col-md-4">
+                <i class="bi bi-wallet2 fs-1 text-success"></i>
+                <h5 class="mt-3">Harga Terjangkau</h5>
+                <p>Nikmati jajanan favorit setiap hari.</p>
+            </div>
+
+            <div class="col-md-4">
+                <i class="bi bi-whatsapp fs-1 text-success"></i>
+                <h5 class="mt-3">Mudah Dipesan</h5>
+                <p>Pesan langsung melalui WhatsApp.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer class="bg-success text-white text-center py-4">
+        <h5>EVO MARKET</h5>
+
+        <p>Jajan Enak, Setiap Hari!</p>
+
+        <a href="https://wa.me/6281268649992"
+           class="text-white text-decoration-none"
+           target="_blank" rel="noopener">
+            <i class="bi bi-whatsapp"></i>
+            0812-6864-9992
+        </a>
+
+        <hr>
+
+        <small>
+            &copy; 2026 Evo Market. All Rights Reserved.
+        </small>
+
+        <p class="mb-0 mt-2">
+            Developed by Yusuf Hanafiah
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
