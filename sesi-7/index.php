@@ -119,12 +119,23 @@ $jumlah = $hasil->num_rows;
         <section id="daftar" class="panel records">
             <h2>Daftar produk</h2><p class="muted">Data terbaru dari database MySQL.</p>
             <?php if ($jenis === 'sukses'): ?><div class="notice success" role="status"><?= aman($pesan) ?></div><?php endif; ?>
+                <?php if ($jenis === 'gagal-hapus'): ?>
+    <div class="notice error" role="alert">
+        <?= aman($pesan) ?>
+    </div>
+<?php endif; ?>
             <div class="table-responsive">
             <table class="table">
-                <thead><tr><th scope="col">Produk</th><th scope="col">Harga</th></tr></thead>
+<thead>
+    <tr>
+        <th scope="col">Produk</th>
+        <th scope="col">Harga</th>
+        <th scope="col">Aksi</th>
+    </tr>
+</thead>
                 <tbody>
                     <?php if ($jumlah === 0): ?>
-                        <tr><td colspan="2" class="empty">Belum ada produk.</td></tr>
+                        <tr><td colspan="3" class="empty">Belum ada produk.</td></tr>
                     <?php else: ?>
                         <?php while ($produk = $hasil->fetch_assoc()): ?>
                             <tr><td><div class="product-info">
@@ -134,7 +145,31 @@ $jumlah = $hasil->num_rows;
                                     <span class="product-placeholder" aria-hidden="true">E</span>
                                 <?php endif; ?>
                                 <div><strong><?= aman($produk['nama']) ?></strong><small><?= aman($produk['deskripsi']) ?></small><small class="stock"><?= aman($produk['kategori']) ?> · Stok: <?= aman($produk['stok'] ?? '—') ?></small></div>
-                            </div></td><td class="price"><?= aman(rupiah($produk['harga'])) ?></td></tr>
+   </div></td>
+<td class="price"><?= aman(rupiah($produk['harga'])) ?></td>
+<td>
+    <a href="edit.php?id=<?= aman($produk['id']) ?>"
+       style="display:inline-block;background:#ffc107;color:#212529;padding:8px 12px;border-radius:5px;text-decoration:none;margin-bottom:5px;">
+        Edit
+    </a>
+
+    <form action="proses_hapus.php" method="POST"
+          onsubmit="return confirm('Yakin ingin menghapus produk ini?');">
+
+        <input type="hidden" name="id"
+               value="<?= aman($produk['id']) ?>">
+
+        <input type="hidden" name="token"
+               value="<?= aman($_SESSION['token']) ?>">
+
+        <button type="submit"
+                style="background:#dc3545;color:white;border:none;padding:8px 12px;border-radius:5px;cursor:pointer;">
+            Hapus
+        </button>
+
+    </form>
+</td>
+</tr>
                         <?php endwhile; ?>
                     <?php endif; ?>
                 </tbody>
